@@ -119,3 +119,7 @@ wye wyed widen
 # Names which Do
 Common first names which are homophones of verbs.  
 Art, Barb, Berry, Bill, Bob, Candy, Carol, Chuck, Don, Doug, Gage, Grant, Huck, Jack, Jimmy, Kerry, Mark, Mary, Matt, Mike, Neil, Nick, Paige, Pat, Peg, Peter, Phill, Ralph, Rob, Roger, Rowan, Russell, Stew, Sue, Tucker, Tye, Wayne, Will
+
+# Instructional Names
+Objects whose name is also the instructions for how to make them.
+Chop sticks, toast...
